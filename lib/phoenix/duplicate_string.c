@@ -7,6 +7,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include "../../includes/phoenix.h"
 
 char *duplicate_string(char const *src)
 {
