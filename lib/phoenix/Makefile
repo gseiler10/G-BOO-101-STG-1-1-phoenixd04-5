@@ -14,9 +14,22 @@ SRC = is_prime_number.c \
       show_number.c \
       show_string.c \
       concat_strings.c  \
+      to_number.c \
+      duplicate_string.c      \
       to_number.c
 
-OBJ = $(SRC:.c=.o)
+OBJ = is_prime_number.o \
+      my_putchar.o \
+      my_strcpy.o \
+      my_strncmp.o \
+      my_strstr.o \
+      reverse_string.o \
+      show_number.o \
+      show_string.o \
+      concat_strings.o  \
+      to_number.o \
+      duplicate_string.o      \
+      to_number.o
 
 NAME = libphoenix.a
 
@@ -24,9 +37,6 @@ all: $(NAME)
 
 $(NAME): $(OBJ)
 	ar rc $(NAME) $(OBJ)
-
-%.o: %.c
-	epiclang -c $< -o $@
 
 clean:
 	rm -f $(OBJ)
